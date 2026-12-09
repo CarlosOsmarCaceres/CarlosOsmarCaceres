@@ -5,7 +5,7 @@ suppliers, quotes, stock, costs and customer service.
 
 ### 🧩 Now
 - **COC Solución Digital:** custom management systems for businesses.
-- **AcroLatina:** management platform for an acroyoga school, in production with
+- **[AcroLatina](https://github.com/CarlosOsmarCaceres/acrolatina-case-study):** management platform for an acroyoga school, in production with
   50–80 students. Class bookings, attendance, levels, fees and payment review.
   Hexagonal architecture · tested with Vitest.
 
