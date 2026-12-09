@@ -17,8 +17,6 @@ suppliers, quotes, stock, costs and customer service.
 ### 🧪 Testing projects
 - [test-web](https://github.com/CarlosOsmarCaceres/test-web): E2E suite with Playwright, Page Object Model and Allure.
 - [test-app](https://github.com/CarlosOsmarCaceres/test-app): mobile automation with Appium, WebdriverIO and Allure.
-- [mi-agentic-qa-upex](https://github.com/CarlosOsmarCaceres/mi-agentic-qa-upex): UPEX Agentic QA program. Playwright tests connected to AI agents via MCP.
-
 ### 🛠️ Stack
 <p>
   <img src="https://skillicons.dev/icons?i=react,ts,nodejs,supabase,nextjs,tailwind,postgres,express,vitest,docker&perline=10" alt="React, TypeScript, Node.js, Supabase, Next.js, Tailwind CSS, PostgreSQL, Express, Vitest, Docker">
